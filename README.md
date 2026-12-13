@@ -361,6 +361,14 @@ Use these bullets **only after you have implemented and tested each item**:
 
 For a short interview pitch and project Q&A, see [`docs/resume-points.md`](docs/resume-points.md).
 
+## Next improvements
 
+1. Add authentication and role-based access.
+2. Put Apache/Nginx in front as a reverse proxy and configure HTTPS.
+3. Ship logs through journald or a structured logging service.
+4. Add a tested systemd timer or cron backup with restore drills.
+5. Add automated tests and a GitHub Actions workflow.
+6. Add CloudWatch metrics/logs when deploying to AWS.
+7. Containerize with Docker only after the Linux/systemd version is understood.
 
 ---
